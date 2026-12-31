@@ -53,6 +53,7 @@ See LICENSE for details. Unauthorized code copy and use or distribution is prohi
 - [Example Scenarios](#-example-scenarios)
 - [Roadmap](#-roadmap)
 - [Contributing](#-contributing)
+- [Support EventCure](#-support-eventcure)
 - [Developer](#-developer)
 - [Acknowledgements](#-acknowledgements)
 - [License](#-license)
@@ -940,6 +941,43 @@ Contributions are welcome. Please follow these steps:
 - Keep API logic in `/api/` files, not inside components
 - Dark mode must work for all new UI — use Tailwind's `dark:` variants consistently
 - Toast notifications should use the existing toast pattern in each module
+
+---
+
+## ☕ Support EventCure
+
+<div align="center">
+
+  <h3>Like what we're building?</h3>
+
+  <p>
+    EventCure is built to make event hospitality operations
+    simpler, smarter and more efficient.
+  </p>
+
+  <p>
+    If you find this project useful or appreciate the work
+    behind it, consider supporting its continued development.
+  </p>
+
+  <br/>
+
+  <a href="https://buymeacoffee.com/kushdeveloper" target="_blank">
+    <img
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+      alt="Buy Me A Coffee"
+      height="55"
+      width="217"
+    />
+  </a>
+
+  <br/><br/>
+
+  <sub>
+    Your support helps keep the ideas brewing and the development moving. ❤️
+  </sub>
+
+</div>
 
 ---
 
